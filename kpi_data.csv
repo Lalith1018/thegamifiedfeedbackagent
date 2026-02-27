@@ -1,0 +1,723 @@
+employee,sales,deliveries,customer_rating,attendance,score,level,badge,feedback,role_type
+Vikram_1,51,53,4.1,89,73.8,🔥 Pro,🛠️ Consistent,"Vikram_1, improving attendance can boost performance.",Support
+Meena_2,97,33,4.6,99,76.5,🔥 Pro,🛠️ Consistent,Good progress Meena_2. Focus on customer satisfaction.,Operations
+Kiran_3,87,43,3.8,84,70.2,🔥 Pro,🛠️ Consistent,"Kiran_3, improving attendance can boost performance.",Operations
+Amit_4,64,46,4.5,99,69.9,⭐ Rising,🛠️ Consistent,Good progress Amit_4. Focus on customer satisfaction.,Operations
+Pooja_5,95,50,4.6,95,89.6,🏆 Elite,🛠️ Consistent,Good progress Pooja_5. Focus on customer satisfaction.,Sales
+Divya_6,78,48,4.1,82,76.6,🔥 Pro,🛠️ Consistent,"Divya_6, improving attendance can boost performance.",Sales
+Neha_7,94,43,4.2,86,77.0,🔥 Pro,🛠️ Consistent,"Neha_7, improving attendance can boost performance.",Support
+Amit_8,98,40,3.9,94,74.0,🔥 Pro,🛠️ Consistent,Good progress Amit_8. Focus on customer satisfaction.,Support
+Sneha_9,72,57,4.2,90,75.9,🔥 Pro,🛠️ Consistent,Good progress Sneha_9. Focus on customer satisfaction.,Sales
+John_10,96,44,4.4,94,88.2,🏆 Elite,🛠️ Consistent,Good progress John_10. Focus on customer satisfaction.,Sales
+Kiran_11,85,39,4.8,93,75.3,🔥 Pro,🥇 Customer Hero,Good progress Kiran_11. Focus on customer satisfaction.,Operations
+Rekha_12,62,52,3.9,89,66.5,⭐ Rising,🛠️ Consistent,"Rekha_12, improving attendance can boost performance.",Operations
+Nisha_13,55,57,4.1,85,66.3,⭐ Rising,🛠️ Consistent,"Nisha_13, improving attendance can boost performance.",Sales
+Anil_14,67,44,4.6,93,74.8,🔥 Pro,🛠️ Consistent,Good progress Anil_14. Focus on customer satisfaction.,Sales
+Neha_15,67,41,4.1,90,73.7,🔥 Pro,🛠️ Consistent,Good progress Neha_15. Focus on customer satisfaction.,Support
+Arjun_16,88,50,4.0,89,81.9,🔥 Pro,🛠️ Consistent,"Arjun_16, improving attendance can boost performance.",Sales
+Neha_17,79,42,4.1,99,75.4,🔥 Pro,🛠️ Consistent,Good progress Neha_17. Focus on customer satisfaction.,Support
+Divya_18,93,40,4.8,83,87.6,🏆 Elite,🥇 Customer Hero,"Divya_18, improving attendance can boost performance.",Sales
+Divya_19,52,55,4.2,90,65.7,⭐ Rising,🛠️ Consistent,Good progress Divya_19. Focus on customer satisfaction.,Sales
+Arjun_20,63,59,4.9,92,86.1,🏆 Elite,🥇 Customer Hero,Good progress Arjun_20. Focus on customer satisfaction.,Support
+Amit_21,91,45,4.3,96,85.4,🏆 Elite,🛠️ Consistent,Good progress Amit_21. Focus on customer satisfaction.,Sales
+Ravi_22,66,34,4.1,99,72.5,🔥 Pro,🛠️ Consistent,Good progress Ravi_22. Focus on customer satisfaction.,Support
+Madhu_23,66,53,4.5,100,75.3,🔥 Pro,🛠️ Consistent,Good progress Madhu_23. Focus on customer satisfaction.,Sales
+Bhavna_24,73,37,5.0,86,71.6,🔥 Pro,🥇 Customer Hero,"Bhavna_24, improving attendance can boost performance.",Operations
+Sanjana_25,81,32,4.7,85,79.4,🔥 Pro,🛠️ Consistent,"Sanjana_25, improving attendance can boost performance.",Support
+Ravi_26,90,35,4.8,95,83.1,🔥 Pro,🥇 Customer Hero,Good progress Ravi_26. Focus on customer satisfaction.,Support
+Chaitra_27,54,42,4.3,96,75.0,🔥 Pro,🛠️ Consistent,Good progress Chaitra_27. Focus on customer satisfaction.,Support
+Varun_28,66,47,4.8,82,74.7,🔥 Pro,🥇 Customer Hero,"Varun_28, improving attendance can boost performance.",Sales
+Vikram_29,93,58,4.4,90,80.7,🔥 Pro,🛠️ Consistent,Good progress Vikram_29. Focus on customer satisfaction.,Operations
+Lakshmi_30,57,39,4.3,96,74.7,🔥 Pro,🛠️ Consistent,Good progress Lakshmi_30. Focus on customer satisfaction.,Support
+Rahul_31,96,58,4.7,98,91.8,🏆 Elite,🛠️ Consistent,Good progress Rahul_31. Focus on customer satisfaction.,Sales
+Suresh_32,82,59,3.9,91,79.4,🔥 Pro,🛠️ Consistent,Good progress Suresh_32. Focus on customer satisfaction.,Sales
+Sanjana_33,88,36,4.0,87,69.9,⭐ Rising,🛠️ Consistent,"Sanjana_33, improving attendance can boost performance.",Operations
+Madhu_34,99,59,4.4,82,90.0,🏆 Elite,🛠️ Consistent,"Madhu_34, improving attendance can boost performance.",Sales
+Chaitra_35,70,45,3.8,93,71.6,🔥 Pro,🛠️ Consistent,Good progress Chaitra_35. Focus on customer satisfaction.,Sales
+Deepak_36,65,31,4.1,100,63.4,⭐ Rising,🛠️ Consistent,Good progress Deepak_36. Focus on customer satisfaction.,Operations
+Kiran_37,55,53,4.4,84,67.2,⭐ Rising,🛠️ Consistent,"Kiran_37, improving attendance can boost performance.",Operations
+Madhu_38,99,34,4.0,97,73.6,🔥 Pro,🛠️ Consistent,Good progress Madhu_38. Focus on customer satisfaction.,Operations
+Tarun_39,60,38,4.4,95,65.3,⭐ Rising,🛠️ Consistent,Good progress Tarun_39. Focus on customer satisfaction.,Operations
+Amit_40,84,54,4.7,88,78.4,🔥 Pro,🛠️ Consistent,"Amit_40, improving attendance can boost performance.",Operations
+Deepak_41,75,51,4.6,96,79.8,🔥 Pro,🛠️ Consistent,Good progress Deepak_41. Focus on customer satisfaction.,Sales
+Varun_42,78,33,4.1,84,75.3,🔥 Pro,🛠️ Consistent,"Varun_42, improving attendance can boost performance.",Sales
+Lakshmi_43,51,48,4.5,100,78.7,🔥 Pro,🛠️ Consistent,Good progress Lakshmi_43. Focus on customer satisfaction.,Support
+Divya_44,50,32,4.6,83,74.9,🔥 Pro,🛠️ Consistent,"Divya_44, improving attendance can boost performance.",Support
+Divya_45,54,58,3.8,92,64.8,⭐ Rising,🛠️ Consistent,Good progress Divya_45. Focus on customer satisfaction.,Sales
+Arjun_46,82,37,4.1,97,74.5,🔥 Pro,🛠️ Consistent,Good progress Arjun_46. Focus on customer satisfaction.,Support
+Amit_47,84,34,4.7,100,73.6,🔥 Pro,🛠️ Consistent,Good progress Amit_47. Focus on customer satisfaction.,Operations
+Rekha_48,80,37,4.7,95,81.3,🔥 Pro,🛠️ Consistent,Good progress Rekha_48. Focus on customer satisfaction.,Support
+Pooja_49,56,33,4.6,93,63.6,⭐ Rising,🛠️ Consistent,Good progress Pooja_49. Focus on customer satisfaction.,Operations
+Swathi_50,76,44,4.8,83,82.3,🔥 Pro,🥇 Customer Hero,"Swathi_50, improving attendance can boost performance.",Support
+Sneha_51,53,42,4.7,85,65.2,⭐ Rising,🛠️ Consistent,"Sneha_51, improving attendance can boost performance.",Operations
+Manoj_52,62,36,4.4,86,69.6,⭐ Rising,🛠️ Consistent,"Manoj_52, improving attendance can boost performance.",Sales
+Swathi_53,61,38,4.4,84,64.5,⭐ Rising,🛠️ Consistent,"Swathi_53, improving attendance can boost performance.",Operations
+Praveen_54,85,33,3.9,99,68.7,⭐ Rising,🛠️ Consistent,Good progress Praveen_54. Focus on customer satisfaction.,Operations
+Rahul_55,55,59,4.7,89,82.6,🔥 Pro,🛠️ Consistent,"Rahul_55, improving attendance can boost performance.",Support
+Neha_56,76,45,4.4,94,72.1,🔥 Pro,🛠️ Consistent,Good progress Neha_56. Focus on customer satisfaction.,Operations
+Priya_57,60,42,3.8,94,66.4,⭐ Rising,🛠️ Consistent,Good progress Priya_57. Focus on customer satisfaction.,Sales
+Kavya_58,100,55,4.3,95,90.8,🏆 Elite,🛠️ Consistent,Good progress Kavya_58. Focus on customer satisfaction.,Sales
+Tarun_59,92,52,4.4,88,86.4,🏆 Elite,🛠️ Consistent,"Tarun_59, improving attendance can boost performance.",Sales
+Nisha_60,63,60,3.9,99,70.8,🔥 Pro,🛠️ Consistent,Good progress Nisha_60. Focus on customer satisfaction.,Sales
+Priya_61,97,40,3.9,100,74.5,🔥 Pro,🛠️ Consistent,Good progress Priya_61. Focus on customer satisfaction.,Support
+Gopi_62,82,59,4.8,87,84.4,🔥 Pro,🥇 Customer Hero,"Gopi_62, improving attendance can boost performance.",Sales
+Priya_63,82,32,4.8,84,81.4,🔥 Pro,🥇 Customer Hero,"Priya_63, improving attendance can boost performance.",Sales
+Chaitra_64,54,51,4.8,94,82.6,🔥 Pro,🥇 Customer Hero,Good progress Chaitra_64. Focus on customer satisfaction.,Support
+Vikram_65,86,37,4.5,83,78.3,🔥 Pro,🛠️ Consistent,"Vikram_65, improving attendance can boost performance.",Support
+Ganesh_66,55,43,4.6,100,69.4,⭐ Rising,🛠️ Consistent,Good progress Ganesh_66. Focus on customer satisfaction.,Sales
+Varun_67,70,59,4.1,92,72.5,🔥 Pro,🛠️ Consistent,Good progress Varun_67. Focus on customer satisfaction.,Operations
+Manoj_68,66,42,4.0,91,70.3,🔥 Pro,🛠️ Consistent,Good progress Manoj_68. Focus on customer satisfaction.,Sales
+Keerthi_69,70,59,4.7,84,75.3,🔥 Pro,🛠️ Consistent,"Keerthi_69, improving attendance can boost performance.",Operations
+Rahul_70,79,49,5.0,85,86.2,🏆 Elite,🥇 Customer Hero,"Rahul_70, improving attendance can boost performance.",Support
+Arjun_71,84,36,4.4,86,80.6,🔥 Pro,🛠️ Consistent,"Arjun_71, improving attendance can boost performance.",Sales
+Ajay_72,54,58,4.1,91,67.3,⭐ Rising,🛠️ Consistent,Good progress Ajay_72. Focus on customer satisfaction.,Operations
+Neha_73,78,56,4.5,91,76.3,🔥 Pro,🛠️ Consistent,Good progress Neha_73. Focus on customer satisfaction.,Operations
+Ganesh_74,91,46,3.8,99,73.8,🔥 Pro,🛠️ Consistent,Good progress Ganesh_74. Focus on customer satisfaction.,Support
+Deepak_75,92,33,4.9,86,87.3,🏆 Elite,🥇 Customer Hero,"Deepak_75, improving attendance can boost performance.",Sales
+Kavya_76,57,58,3.9,99,74.0,🔥 Pro,🛠️ Consistent,Good progress Kavya_76. Focus on customer satisfaction.,Support
+Ravi_77,67,39,4.5,92,77.7,🔥 Pro,🛠️ Consistent,Good progress Ravi_77. Focus on customer satisfaction.,Support
+Amit_78,93,50,4.8,98,90.1,🏆 Elite,🥇 Customer Hero,Good progress Amit_78. Focus on customer satisfaction.,Sales
+Ramesh_79,66,58,4.9,83,76.5,🔥 Pro,🥇 Customer Hero,"Ramesh_79, improving attendance can boost performance.",Sales
+Kiran_80,90,43,4.8,83,83.5,🔥 Pro,🥇 Customer Hero,"Kiran_80, improving attendance can boost performance.",Support
+Rahul_81,71,54,4.0,90,70.5,🔥 Pro,🛠️ Consistent,Good progress Rahul_81. Focus on customer satisfaction.,Operations
+Neha_82,97,44,4.5,95,89.4,🏆 Elite,🛠️ Consistent,Good progress Neha_82. Focus on customer satisfaction.,Sales
+Tarun_83,50,33,3.9,86,60.3,⭐ Rising,🛠️ Consistent,"Tarun_83, improving attendance can boost performance.",Sales
+Madhu_84,52,56,4.2,99,76.7,🔥 Pro,🛠️ Consistent,Good progress Madhu_84. Focus on customer satisfaction.,Support
+Ravi_85,77,34,3.9,93,70.6,🔥 Pro,🛠️ Consistent,Good progress Ravi_85. Focus on customer satisfaction.,Support
+John_86,72,36,4.6,85,78.1,🔥 Pro,🛠️ Consistent,"John_86, improving attendance can boost performance.",Support
+Ajay_87,99,47,4.9,95,82.7,🔥 Pro,🥇 Customer Hero,Good progress Ajay_87. Focus on customer satisfaction.,Operations
+Ganesh_88,97,34,4.9,89,84.2,🔥 Pro,🥇 Customer Hero,"Ganesh_88, improving attendance can boost performance.",Support
+Neha_89,61,58,4.3,87,70.8,🔥 Pro,🛠️ Consistent,"Neha_89, improving attendance can boost performance.",Sales
+Lakshmi_90,100,59,4.3,89,90.6,🏆 Elite,🛠️ Consistent,"Lakshmi_90, improving attendance can boost performance.",Sales
+Rohit_91,60,55,4.6,94,72.5,🔥 Pro,🛠️ Consistent,Good progress Rohit_91. Focus on customer satisfaction.,Sales
+John_92,80,37,4.0,96,77.3,🔥 Pro,🛠️ Consistent,Good progress John_92. Focus on customer satisfaction.,Sales
+Ajay_93,69,56,4.8,89,75.2,🔥 Pro,🥇 Customer Hero,"Ajay_93, improving attendance can boost performance.",Operations
+Divya_94,51,51,4.0,92,72.5,🔥 Pro,🛠️ Consistent,Good progress Divya_94. Focus on customer satisfaction.,Support
+Rohit_95,54,60,4.7,93,70.5,🔥 Pro,🛠️ Consistent,Good progress Rohit_95. Focus on customer satisfaction.,Sales
+Sanjana_96,75,51,5.0,99,82.5,🔥 Pro,🥇 Customer Hero,Good progress Sanjana_96. Focus on customer satisfaction.,Sales
+Lakshmi_97,51,33,4.9,90,67.2,⭐ Rising,🥇 Customer Hero,Good progress Lakshmi_97. Focus on customer satisfaction.,Sales
+Suresh_98,87,60,5.0,83,82.4,🔥 Pro,🥇 Customer Hero,"Suresh_98, improving attendance can boost performance.",Operations
+Sneha_99,88,43,4.2,92,82.7,🔥 Pro,🛠️ Consistent,Good progress Sneha_99. Focus on customer satisfaction.,Sales
+Swathi_100,88,46,3.9,100,74.8,🔥 Pro,🛠️ Consistent,Good progress Swathi_100. Focus on customer satisfaction.,Support
+Pooja_101,66,31,4.7,82,77.4,🔥 Pro,🛠️ Consistent,"Pooja_101, improving attendance can boost performance.",Support
+Varun_102,84,51,4.7,88,77.5,🔥 Pro,🛠️ Consistent,"Varun_102, improving attendance can boost performance.",Operations
+Tejas_103,77,32,4.9,92,80.3,🔥 Pro,🥇 Customer Hero,Good progress Tejas_103. Focus on customer satisfaction.,Sales
+Ganesh_104,70,51,4.8,91,83.9,🔥 Pro,🥇 Customer Hero,Good progress Ganesh_104. Focus on customer satisfaction.,Support
+Sanjana_105,69,51,4.3,94,74.8,🔥 Pro,🛠️ Consistent,Good progress Sanjana_105. Focus on customer satisfaction.,Sales
+Nisha_106,85,34,4.0,94,72.7,🔥 Pro,🛠️ Consistent,Good progress Nisha_106. Focus on customer satisfaction.,Support
+Suresh_107,89,48,4.2,99,76.2,🔥 Pro,🛠️ Consistent,Good progress Suresh_107. Focus on customer satisfaction.,Operations
+Rahul_108,69,39,4.1,100,73.0,🔥 Pro,🛠️ Consistent,Good progress Rahul_108. Focus on customer satisfaction.,Sales
+Chaitra_109,91,40,4.4,96,85.5,🏆 Elite,🛠️ Consistent,Good progress Chaitra_109. Focus on customer satisfaction.,Sales
+Amit_110,82,45,4.8,87,83.5,🔥 Pro,🥇 Customer Hero,"Amit_110, improving attendance can boost performance.",Support
+Kiran_111,68,46,4.6,92,80.4,🔥 Pro,🛠️ Consistent,Good progress Kiran_111. Focus on customer satisfaction.,Support
+Kiran_112,98,37,4.6,89,81.3,🔥 Pro,🛠️ Consistent,"Kiran_112, improving attendance can boost performance.",Support
+Pooja_113,59,30,3.9,97,68.4,⭐ Rising,🛠️ Consistent,Good progress Pooja_113. Focus on customer satisfaction.,Support
+Ganesh_114,99,32,4.3,100,88.5,🏆 Elite,🛠️ Consistent,Good progress Ganesh_114. Focus on customer satisfaction.,Sales
+Pooja_115,95,52,4.3,94,80.9,🔥 Pro,🛠️ Consistent,Good progress Pooja_115. Focus on customer satisfaction.,Support
+Manoj_116,59,50,4.6,85,70.6,🔥 Pro,🛠️ Consistent,"Manoj_116, improving attendance can boost performance.",Sales
+Swathi_117,64,35,4.8,98,74.1,🔥 Pro,🥇 Customer Hero,Good progress Swathi_117. Focus on customer satisfaction.,Sales
+Keerthi_118,53,47,4.1,85,72.4,🔥 Pro,🛠️ Consistent,"Keerthi_118, improving attendance can boost performance.",Support
+Keerthi_119,58,55,4.4,98,70.7,🔥 Pro,🛠️ Consistent,Good progress Keerthi_119. Focus on customer satisfaction.,Sales
+Tarun_120,88,40,4.9,96,85.2,🏆 Elite,🥇 Customer Hero,Good progress Tarun_120. Focus on customer satisfaction.,Support
+Ganesh_121,96,58,4.4,99,90.1,🏆 Elite,🛠️ Consistent,Good progress Ganesh_121. Focus on customer satisfaction.,Sales
+Praveen_122,60,53,4.8,96,72.3,🔥 Pro,🥇 Customer Hero,Good progress Praveen_122. Focus on customer satisfaction.,Operations
+Kavya_123,98,37,4.8,90,90.5,🏆 Elite,🥇 Customer Hero,Good progress Kavya_123. Focus on customer satisfaction.,Sales
+Varun_124,81,50,4.1,96,76.9,🔥 Pro,🛠️ Consistent,Good progress Varun_124. Focus on customer satisfaction.,Support
+Arjun_125,95,39,4.1,92,74.0,🔥 Pro,🛠️ Consistent,Good progress Arjun_125. Focus on customer satisfaction.,Operations
+Harsha_126,84,32,4.0,89,71.7,🔥 Pro,🛠️ Consistent,"Harsha_126, improving attendance can boost performance.",Support
+Anil_127,94,34,4.6,84,74.4,🔥 Pro,🛠️ Consistent,"Anil_127, improving attendance can boost performance.",Operations
+Karthik_128,76,40,4.5,95,71.3,🔥 Pro,🛠️ Consistent,Good progress Karthik_128. Focus on customer satisfaction.,Operations
+Priya_129,63,56,4.3,100,79.1,🔥 Pro,🛠️ Consistent,Good progress Priya_129. Focus on customer satisfaction.,Support
+Anita_130,98,48,4.3,82,79.2,🔥 Pro,🛠️ Consistent,"Anita_130, improving attendance can boost performance.",Support
+Ajay_131,69,54,4.3,95,78.8,🔥 Pro,🛠️ Consistent,Good progress Ajay_131. Focus on customer satisfaction.,Support
+Madhu_132,97,53,4.5,89,80.9,🔥 Pro,🛠️ Consistent,"Madhu_132, improving attendance can boost performance.",Operations
+Ramesh_133,64,38,4.3,82,73.8,🔥 Pro,🛠️ Consistent,"Ramesh_133, improving attendance can boost performance.",Support
+Anil_134,71,51,4.6,94,81.9,🔥 Pro,🛠️ Consistent,Good progress Anil_134. Focus on customer satisfaction.,Support
+Neha_135,79,59,4.0,99,77.6,🔥 Pro,🛠️ Consistent,Good progress Neha_135. Focus on customer satisfaction.,Support
+Anita_136,75,48,4.5,82,79.3,🔥 Pro,🛠️ Consistent,"Anita_136, improving attendance can boost performance.",Support
+Kiran_137,91,43,4.0,96,83.4,🔥 Pro,🛠️ Consistent,Good progress Kiran_137. Focus on customer satisfaction.,Sales
+Suresh_138,53,38,4.3,88,61.9,⭐ Rising,🛠️ Consistent,"Suresh_138, improving attendance can boost performance.",Operations
+Keerthi_139,70,40,4.7,94,70.6,🔥 Pro,🛠️ Consistent,Good progress Keerthi_139. Focus on customer satisfaction.,Operations
+Rohit_140,98,60,4.8,90,85.2,🏆 Elite,🥇 Customer Hero,Good progress Rohit_140. Focus on customer satisfaction.,Operations
+Kiran_141,80,30,4.7,83,79.5,🔥 Pro,🛠️ Consistent,"Kiran_141, improving attendance can boost performance.",Sales
+Ajay_142,64,50,3.9,83,71.5,🔥 Pro,🛠️ Consistent,"Ajay_142, improving attendance can boost performance.",Support
+Anita_143,65,36,4.8,86,73.5,🔥 Pro,🥇 Customer Hero,"Anita_143, improving attendance can boost performance.",Sales
+Manoj_144,58,45,4.6,100,80.0,🔥 Pro,🛠️ Consistent,Good progress Manoj_144. Focus on customer satisfaction.,Support
+Amit_145,79,52,4.1,93,73.2,🔥 Pro,🛠️ Consistent,Good progress Amit_145. Focus on customer satisfaction.,Operations
+Neha_146,88,49,5.0,85,87.4,🏆 Elite,🥇 Customer Hero,"Neha_146, improving attendance can boost performance.",Sales
+Neha_147,69,33,4.5,91,76.6,🔥 Pro,🛠️ Consistent,Good progress Neha_147. Focus on customer satisfaction.,Support
+Rekha_148,93,59,4.9,94,91.2,🏆 Elite,🥇 Customer Hero,Good progress Rekha_148. Focus on customer satisfaction.,Sales
+Pooja_149,54,48,4.6,89,79.1,🔥 Pro,🛠️ Consistent,"Pooja_149, improving attendance can boost performance.",Support
+Sneha_150,94,54,4.2,85,78.1,🔥 Pro,🛠️ Consistent,"Sneha_150, improving attendance can boost performance.",Operations
+Rekha_151,100,31,4.2,95,87.8,🏆 Elite,🛠️ Consistent,Good progress Rekha_151. Focus on customer satisfaction.,Sales
+Tejas_152,54,46,4.6,82,65.8,⭐ Rising,🛠️ Consistent,"Tejas_152, improving attendance can boost performance.",Operations
+Karthik_153,81,33,4.3,93,78.9,🔥 Pro,🛠️ Consistent,Good progress Karthik_153. Focus on customer satisfaction.,Sales
+Keerthi_154,95,34,4.3,98,77.7,🔥 Pro,🛠️ Consistent,Good progress Keerthi_154. Focus on customer satisfaction.,Support
+Rohit_155,89,55,4.9,97,89.1,🏆 Elite,🥇 Customer Hero,Good progress Rohit_155. Focus on customer satisfaction.,Sales
+Keerthi_156,77,56,4.7,90,77.1,🔥 Pro,🛠️ Consistent,Good progress Keerthi_156. Focus on customer satisfaction.,Operations
+Harsha_157,65,56,4.9,90,76.5,🔥 Pro,🥇 Customer Hero,Good progress Harsha_157. Focus on customer satisfaction.,Sales
+Praveen_158,65,54,4.4,94,71.5,🔥 Pro,🛠️ Consistent,Good progress Praveen_158. Focus on customer satisfaction.,Operations
+Lakshmi_159,51,45,4.8,87,67.5,⭐ Rising,🥇 Customer Hero,"Lakshmi_159, improving attendance can boost performance.",Sales
+Ramesh_160,63,41,4.8,92,69.2,⭐ Rising,🥇 Customer Hero,Good progress Ramesh_160. Focus on customer satisfaction.,Operations
+Rohit_161,88,52,4.9,99,87.9,🏆 Elite,🥇 Customer Hero,Good progress Rohit_161. Focus on customer satisfaction.,Support
+Rahul_162,83,60,4.0,89,77.2,🔥 Pro,🛠️ Consistent,"Rahul_162, improving attendance can boost performance.",Support
+Karthik_163,81,47,4.7,97,83.1,🔥 Pro,🛠️ Consistent,Good progress Karthik_163. Focus on customer satisfaction.,Sales
+Ramesh_164,78,55,3.8,91,76.4,🔥 Pro,🛠️ Consistent,Good progress Ramesh_164. Focus on customer satisfaction.,Sales
+Divya_165,75,52,4.1,100,77.1,🔥 Pro,🛠️ Consistent,Good progress Divya_165. Focus on customer satisfaction.,Support
+Tejas_166,80,47,4.4,95,74.0,🔥 Pro,🛠️ Consistent,Good progress Tejas_166. Focus on customer satisfaction.,Operations
+Tarun_167,71,41,4.6,90,70.2,🔥 Pro,🛠️ Consistent,Good progress Tarun_167. Focus on customer satisfaction.,Operations
+Deepak_168,66,37,3.9,88,63.1,⭐ Rising,🛠️ Consistent,"Deepak_168, improving attendance can boost performance.",Operations
+Harsha_169,57,53,4.4,87,77.8,🔥 Pro,🛠️ Consistent,"Harsha_169, improving attendance can boost performance.",Support
+Pooja_170,63,53,4.4,100,71.2,🔥 Pro,🛠️ Consistent,Good progress Pooja_170. Focus on customer satisfaction.,Operations
+Varun_171,88,39,5.0,88,86.7,🏆 Elite,🥇 Customer Hero,"Varun_171, improving attendance can boost performance.",Sales
+Nisha_172,64,41,4.0,82,68.3,⭐ Rising,🛠️ Consistent,"Nisha_172, improving attendance can boost performance.",Sales
+Madhu_173,58,38,3.9,83,68.5,⭐ Rising,🛠️ Consistent,"Madhu_173, improving attendance can boost performance.",Support
+Tarun_174,68,52,4.9,97,85.7,🏆 Elite,🥇 Customer Hero,Good progress Tarun_174. Focus on customer satisfaction.,Support
+Sneha_175,50,48,4.1,97,73.5,🔥 Pro,🛠️ Consistent,Good progress Sneha_175. Focus on customer satisfaction.,Support
+Praveen_176,71,35,5.0,90,70.8,🔥 Pro,🥇 Customer Hero,Good progress Praveen_176. Focus on customer satisfaction.,Operations
+Gopi_177,57,56,3.9,97,67.2,⭐ Rising,🛠️ Consistent,Good progress Gopi_177. Focus on customer satisfaction.,Sales
+Arjun_178,86,50,4.6,86,84.2,🔥 Pro,🛠️ Consistent,"Arjun_178, improving attendance can boost performance.",Sales
+Ravi_179,86,60,4.2,89,83.1,🔥 Pro,🛠️ Consistent,"Ravi_179, improving attendance can boost performance.",Sales
+Vikram_180,85,54,4.3,89,82.6,🔥 Pro,🛠️ Consistent,"Vikram_180, improving attendance can boost performance.",Sales
+Varun_181,74,44,4.9,91,73.9,🔥 Pro,🥇 Customer Hero,Good progress Varun_181. Focus on customer satisfaction.,Operations
+Naveen_182,77,39,4.5,83,77.7,🔥 Pro,🛠️ Consistent,"Naveen_182, improving attendance can boost performance.",Sales
+Ganesh_183,97,33,4.9,88,77.2,🔥 Pro,🥇 Customer Hero,"Ganesh_183, improving attendance can boost performance.",Operations
+Amit_184,66,51,3.9,89,72.5,🔥 Pro,🛠️ Consistent,"Amit_184, improving attendance can boost performance.",Support
+Suresh_185,85,32,4.0,95,72.4,🔥 Pro,🛠️ Consistent,Good progress Suresh_185. Focus on customer satisfaction.,Support
+Praveen_186,94,49,4.4,83,86.6,🏆 Elite,🛠️ Consistent,"Praveen_186, improving attendance can boost performance.",Sales
+Divya_187,68,52,4.1,96,73.4,🔥 Pro,🛠️ Consistent,Good progress Divya_187. Focus on customer satisfaction.,Sales
+Arjun_188,93,37,4.9,100,85.5,🏆 Elite,🥇 Customer Hero,Good progress Arjun_188. Focus on customer satisfaction.,Support
+Pooja_189,77,33,4.5,86,68.6,⭐ Rising,🛠️ Consistent,"Pooja_189, improving attendance can boost performance.",Operations
+Rohit_190,59,32,3.9,91,68.2,⭐ Rising,🛠️ Consistent,Good progress Rohit_190. Focus on customer satisfaction.,Support
+Chaitra_191,97,56,4.5,91,90.2,🏆 Elite,🛠️ Consistent,Good progress Chaitra_191. Focus on customer satisfaction.,Sales
+Praveen_192,57,44,4.6,94,69.9,⭐ Rising,🛠️ Consistent,Good progress Praveen_192. Focus on customer satisfaction.,Sales
+Rohit_193,82,47,4.4,84,78.8,🔥 Pro,🛠️ Consistent,"Rohit_193, improving attendance can boost performance.",Support
+Chaitra_194,52,58,4.3,92,77.6,🔥 Pro,🛠️ Consistent,Good progress Chaitra_194. Focus on customer satisfaction.,Support
+Chaitra_195,66,30,3.9,100,69.4,⭐ Rising,🛠️ Consistent,Good progress Chaitra_195. Focus on customer satisfaction.,Sales
+Naveen_196,51,54,4.6,90,67.5,⭐ Rising,🛠️ Consistent,Good progress Naveen_196. Focus on customer satisfaction.,Sales
+Rekha_197,52,54,4.7,97,69.7,⭐ Rising,🛠️ Consistent,Good progress Rekha_197. Focus on customer satisfaction.,Operations
+Varun_198,91,44,4.9,87,85.4,🏆 Elite,🥇 Customer Hero,"Varun_198, improving attendance can boost performance.",Support
+Naveen_199,77,50,4.8,84,83.7,🔥 Pro,🥇 Customer Hero,"Naveen_199, improving attendance can boost performance.",Support
+Gopi_200,72,43,4.2,85,74.0,🔥 Pro,🛠️ Consistent,"Gopi_200, improving attendance can boost performance.",Sales
+Neha_201,71,43,4.6,91,70.9,🔥 Pro,🛠️ Consistent,Good progress Neha_201. Focus on customer satisfaction.,Operations
+Bhavna_202,98,47,3.8,84,74.7,🔥 Pro,🛠️ Consistent,"Bhavna_202, improving attendance can boost performance.",Operations
+Harsha_203,66,40,3.9,94,69.8,⭐ Rising,🛠️ Consistent,Good progress Harsha_203. Focus on customer satisfaction.,Sales
+Sanjana_204,50,51,4.8,96,82.4,🔥 Pro,🥇 Customer Hero,Good progress Sanjana_204. Focus on customer satisfaction.,Support
+Karthik_205,53,36,4.4,97,62.8,⭐ Rising,🛠️ Consistent,Good progress Karthik_205. Focus on customer satisfaction.,Operations
+Praveen_206,98,31,4.0,99,73.9,🔥 Pro,🛠️ Consistent,Good progress Praveen_206. Focus on customer satisfaction.,Support
+Meena_207,68,44,4.9,97,84.1,🔥 Pro,🥇 Customer Hero,Good progress Meena_207. Focus on customer satisfaction.,Support
+Vikram_208,51,50,4.5,89,66.2,⭐ Rising,🛠️ Consistent,"Vikram_208, improving attendance can boost performance.",Operations
+Neha_209,69,47,3.8,95,71.5,🔥 Pro,🛠️ Consistent,Good progress Neha_209. Focus on customer satisfaction.,Sales
+Kiran_210,64,56,4.9,96,76.6,🔥 Pro,🥇 Customer Hero,Good progress Kiran_210. Focus on customer satisfaction.,Sales
+Vikram_211,91,56,4.0,91,77.2,🔥 Pro,🛠️ Consistent,Good progress Vikram_211. Focus on customer satisfaction.,Operations
+Sanjana_212,95,38,4.3,97,86.8,🏆 Elite,🛠️ Consistent,Good progress Sanjana_212. Focus on customer satisfaction.,Sales
+Gopi_213,65,44,4.5,94,78.7,🔥 Pro,🛠️ Consistent,Good progress Gopi_213. Focus on customer satisfaction.,Support
+Pooja_214,88,46,4.7,86,85.4,🏆 Elite,🛠️ Consistent,"Pooja_214, improving attendance can boost performance.",Sales
+Arjun_215,67,54,4.7,95,76.6,🔥 Pro,🛠️ Consistent,Good progress Arjun_215. Focus on customer satisfaction.,Sales
+Lakshmi_216,100,46,4.1,82,76.6,🔥 Pro,🛠️ Consistent,"Lakshmi_216, improving attendance can boost performance.",Operations
+Nisha_217,96,39,4.8,100,85.0,🔥 Pro,🥇 Customer Hero,Good progress Nisha_217. Focus on customer satisfaction.,Support
+Ramesh_218,59,44,4.4,93,76.8,🔥 Pro,🛠️ Consistent,Good progress Ramesh_218. Focus on customer satisfaction.,Support
+Lakshmi_219,85,54,4.5,96,78.3,🔥 Pro,🛠️ Consistent,Good progress Lakshmi_219. Focus on customer satisfaction.,Operations
+Harsha_220,62,52,4.1,94,75.2,🔥 Pro,🛠️ Consistent,Good progress Harsha_220. Focus on customer satisfaction.,Support
+Nishith,100,100,5.0,100,100.0,🏆 Elite,🥇 Customer Hero,Excellent work Nishith! You're leading the team.,Support
+Nishith,100,100,5.0,100,100.0,🏆 Elite,🥇 Customer Hero,,Support
+Pooja_223,95,32,3.8,98,83.3,🔥 Pro,🛠️ Consistent,,Sales
+Swathi_224,100,40,4.7,85,90.7,🏆 Elite,🛠️ Consistent,,Sales
+Keerthi_225,79,38,4.9,97,84.0,🔥 Pro,🥇 Customer Hero,,Support
+Nisha_226,99,39,3.9,96,74.4,🔥 Pro,🛠️ Consistent,,Operations
+Karthik_227,97,43,4.1,96,87.0,🏆 Elite,🛠️ Consistent,,Sales
+Tejas_228,94,31,3.9,98,83.3,🔥 Pro,🛠️ Consistent,,Sales
+Ajay_229,93,38,4.9,83,88.0,🏆 Elite,🥇 Customer Hero,,Sales
+Rahul_230,79,40,4.5,82,70.9,🔥 Pro,🛠️ Consistent,,Operations
+Amit_231,73,46,4.6,96,81.3,🔥 Pro,🛠️ Consistent,,Support
+Rohit_232,67,47,4.3,98,69.8,⭐ Rising,🛠️ Consistent,,Operations
+Rahul_233,72,37,4.6,86,68.9,⭐ Rising,🛠️ Consistent,,Operations
+Sneha_234,87,54,4.1,86,82.1,🔥 Pro,🛠️ Consistent,,Sales
+Anita_235,50,52,4.9,98,69.4,⭐ Rising,🥇 Customer Hero,,Sales
+Vikram_236,68,52,3.8,97,72.5,🔥 Pro,🛠️ Consistent,,Support
+Sneha_237,92,48,4.3,84,85.0,🔥 Pro,🛠️ Consistent,,Sales
+Manoj_238,89,41,4.0,98,74.9,🔥 Pro,🛠️ Consistent,,Support
+Ravi_239,62,38,4.4,86,65.0,⭐ Rising,🛠️ Consistent,,Operations
+Neha_240,82,51,4.3,83,80.2,🔥 Pro,🛠️ Consistent,,Sales
+Karthik_241,85,60,4.5,86,83.1,🔥 Pro,🛠️ Consistent,,Support
+Swathi_242,96,55,4.8,87,82.8,🔥 Pro,🥇 Customer Hero,,Operations
+Keerthi_243,51,49,4.2,92,64.8,⭐ Rising,🛠️ Consistent,,Sales
+Lakshmi_244,66,44,3.9,87,69.5,⭐ Rising,🛠️ Consistent,,Sales
+Rahul_245,55,42,4.1,90,62.7,⭐ Rising,🛠️ Consistent,,Operations
+Suresh_246,98,60,4.3,93,90.1,🏆 Elite,🛠️ Consistent,,Sales
+Anita_247,54,37,4.9,92,65.9,⭐ Rising,🥇 Customer Hero,,Operations
+Keerthi_248,89,55,4.0,94,77.3,🔥 Pro,🛠️ Consistent,,Support
+Ajay_249,81,55,4.7,90,84.5,🔥 Pro,🛠️ Consistent,,Support
+Ajay_250,86,46,4.5,97,81.5,🔥 Pro,🛠️ Consistent,,Support
+Keerthi_251,52,51,4.1,100,65.5,⭐ Rising,🛠️ Consistent,,Operations
+Tejas_252,51,47,4.6,91,66.9,⭐ Rising,🛠️ Consistent,,Sales
+Praveen_253,93,36,3.9,94,82.9,🔥 Pro,🛠️ Consistent,,Sales
+Sneha_254,71,59,4.8,91,79.3,🔥 Pro,🥇 Customer Hero,,Sales
+Ravi_255,58,58,4.8,97,73.3,🔥 Pro,🥇 Customer Hero,,Operations
+Suresh_256,55,42,4.2,82,65.1,⭐ Rising,🛠️ Consistent,,Sales
+Anita_257,76,59,5.0,95,83.4,🔥 Pro,🥇 Customer Hero,,Sales
+Kiran_258,96,60,4.4,89,89.3,🏆 Elite,🛠️ Consistent,,Sales
+Kavya_259,77,37,4.9,85,80.1,🔥 Pro,🥇 Customer Hero,,Sales
+Kiran_260,72,35,4.9,90,82.0,🔥 Pro,🥇 Customer Hero,,Support
+Anil_261,68,31,4.5,82,64.9,⭐ Rising,🛠️ Consistent,,Operations
+Meena_262,68,46,4.4,86,69.2,⭐ Rising,🛠️ Consistent,,Operations
+Manoj_263,98,36,4.2,99,87.7,🏆 Elite,🛠️ Consistent,,Sales
+Ravi_264,65,36,4.4,89,75.4,🔥 Pro,🛠️ Consistent,,Support
+Lakshmi_265,79,41,4.2,91,75.6,🔥 Pro,🛠️ Consistent,,Support
+Anita_266,95,58,4.6,96,83.1,🔥 Pro,🛠️ Consistent,,Operations
+Sneha_267,59,45,4.6,96,68.4,⭐ Rising,🛠️ Consistent,,Operations
+Priya_268,92,31,4.1,94,70.9,🔥 Pro,🛠️ Consistent,,Operations
+Nisha_269,69,60,3.8,89,70.4,🔥 Pro,🛠️ Consistent,,Operations
+Arjun_270,62,52,4.0,83,72.9,🔥 Pro,🛠️ Consistent,,Support
+Neha_271,81,46,4.6,85,81.2,🔥 Pro,🛠️ Consistent,,Sales
+Rahul_272,53,33,4.5,85,65.3,⭐ Rising,🛠️ Consistent,,Sales
+Anita_273,69,54,4.8,95,75.2,🔥 Pro,🥇 Customer Hero,,Operations
+Karthik_274,94,33,4.0,97,73.7,🔥 Pro,🛠️ Consistent,,Support
+Ravi_275,77,42,4.5,99,72.6,🔥 Pro,🛠️ Consistent,,Operations
+Deepak_276,98,44,3.8,85,72.7,🔥 Pro,🛠️ Consistent,,Support
+Swathi_277,77,42,4.0,88,75.5,🔥 Pro,🛠️ Consistent,,Sales
+Divya_278,93,48,4.2,94,76.9,🔥 Pro,🛠️ Consistent,,Operations
+Kiran_279,82,32,4.5,88,70.0,⭐ Rising,🛠️ Consistent,,Operations
+Rohit_280,72,53,4.6,86,77.5,🔥 Pro,🛠️ Consistent,,Sales
+Anita_281,88,33,3.9,99,80.6,🔥 Pro,🛠️ Consistent,,Sales
+Nisha_282,54,32,4.8,91,78.5,🔥 Pro,🥇 Customer Hero,,Support
+Harsha_283,61,50,3.9,92,72.1,🔥 Pro,🛠️ Consistent,,Support
+Lakshmi_284,58,46,4.5,96,70.2,🔥 Pro,🛠️ Consistent,,Sales
+Praveen_285,92,40,4.8,84,76.8,🔥 Pro,🥇 Customer Hero,,Operations
+Pooja_286,100,60,4.2,93,82.5,🔥 Pro,🛠️ Consistent,,Operations
+Manoj_287,95,41,4.7,91,78.1,🔥 Pro,🛠️ Consistent,,Operations
+Rahul_288,51,48,4.9,97,83.2,🔥 Pro,🥇 Customer Hero,,Support
+Ajay_289,98,51,4.1,93,78.6,🔥 Pro,🛠️ Consistent,,Operations
+Meena_290,82,53,3.9,83,72.2,🔥 Pro,🛠️ Consistent,,Operations
+Suresh_291,72,49,4.2,99,76.0,🔥 Pro,🛠️ Consistent,,Sales
+Vikram_292,64,48,4.1,93,74.5,🔥 Pro,🛠️ Consistent,,Support
+Deepak_293,91,34,4.4,94,78.1,🔥 Pro,🛠️ Consistent,,Support
+Karthik_294,87,51,4.6,89,83.0,🔥 Pro,🛠️ Consistent,,Support
+Sneha_295,82,30,4.8,94,82.2,🔥 Pro,🥇 Customer Hero,,Sales
+Pooja_296,60,56,4.6,94,72.6,🔥 Pro,🛠️ Consistent,,Sales
+Kavya_297,68,43,4.9,92,71.9,🔥 Pro,🥇 Customer Hero,,Operations
+Deepak_298,79,45,4.9,82,74.8,🔥 Pro,🥇 Customer Hero,,Operations
+Bhavna_299,64,40,4.8,96,74.4,🔥 Pro,🥇 Customer Hero,,Sales
+Deepak_300,64,52,4.3,100,70.6,🔥 Pro,🛠️ Consistent,,Operations
+Suresh_301,92,58,4.0,89,77.7,🔥 Pro,🛠️ Consistent,,Support
+Divya_302,89,51,3.9,86,74.0,🔥 Pro,🛠️ Consistent,,Operations
+Kavya_303,100,39,4.3,89,76.4,🔥 Pro,🛠️ Consistent,,Operations
+Ravi_304,57,37,4.4,87,63.3,⭐ Rising,🛠️ Consistent,,Operations
+Lakshmi_305,66,59,4.2,99,74.0,🔥 Pro,🛠️ Consistent,,Sales
+Suresh_306,80,55,3.8,92,72.5,🔥 Pro,🛠️ Consistent,,Operations
+Nisha_307,60,41,4.8,89,68.0,⭐ Rising,🥇 Customer Hero,,Operations
+Suresh_308,78,50,4.1,100,73.0,🔥 Pro,🛠️ Consistent,,Operations
+Suresh_309,85,49,4.5,98,77.0,🔥 Pro,🛠️ Consistent,,Operations
+Tejas_310,87,49,4.6,86,77.0,🔥 Pro,🛠️ Consistent,,Operations
+Priya_311,99,30,4.6,98,80.9,🔥 Pro,🛠️ Consistent,,Support
+Anita_312,74,52,4.7,86,74.6,🔥 Pro,🛠️ Consistent,,Operations
+Bhavna_313,95,60,4.1,97,80.8,🔥 Pro,🛠️ Consistent,,Operations
+Ravi_314,85,47,4.5,83,80.2,🔥 Pro,🛠️ Consistent,,Support
+Manoj_315,56,36,4.3,86,66.0,⭐ Rising,🛠️ Consistent,,Sales
+Harsha_316,64,51,4.8,95,72.8,🔥 Pro,🥇 Customer Hero,,Operations
+Nisha_317,76,31,4.1,82,64.9,⭐ Rising,🛠️ Consistent,,Operations
+Bhavna_318,64,51,4.7,99,72.6,🔥 Pro,🛠️ Consistent,,Operations
+Rohit_319,76,54,4.6,84,79.4,🔥 Pro,🛠️ Consistent,,Sales
+Vikram_320,65,50,4.5,97,74.2,🔥 Pro,🛠️ Consistent,,Sales
+Anita_321,83,54,4.4,86,76.1,🔥 Pro,🛠️ Consistent,,Operations
+Tejas_322,71,47,4.5,89,76.1,🔥 Pro,🛠️ Consistent,,Sales
+Neha_323,90,30,4.7,87,80.1,🔥 Pro,🛠️ Consistent,,Support
+Lakshmi_324,100,32,4.4,86,74.6,🔥 Pro,🛠️ Consistent,,Operations
+Tejas_325,63,52,4.8,83,73.8,🔥 Pro,🥇 Customer Hero,,Sales
+Kiran_326,95,47,4.3,87,86.7,🏆 Elite,🛠️ Consistent,,Sales
+Praveen_327,97,34,4.0,83,72.8,🔥 Pro,🛠️ Consistent,,Support
+Karthik_328,88,42,3.8,99,71.7,🔥 Pro,🛠️ Consistent,,Operations
+Rahul_329,64,39,4.5,94,77.6,🔥 Pro,🛠️ Consistent,,Support
+Deepak_330,73,52,4.2,99,72.6,🔥 Pro,🛠️ Consistent,,Operations
+Anita_331,85,58,4.8,88,85.9,🏆 Elite,🥇 Customer Hero,,Sales
+Vikram_332,72,50,3.9,90,69.0,⭐ Rising,🛠️ Consistent,,Operations
+Sneha_333,78,36,4.5,96,70.8,🔥 Pro,🛠️ Consistent,,Operations
+Karthik_334,54,34,4.9,82,68.0,⭐ Rising,🥇 Customer Hero,,Sales
+Meena_335,75,40,4.3,94,76.7,🔥 Pro,🛠️ Consistent,,Sales
+Meena_336,65,37,4.7,86,73.0,🔥 Pro,🛠️ Consistent,,Sales
+Kavya_337,65,57,4.0,100,72.2,🔥 Pro,🛠️ Consistent,,Sales
+Keerthi_338,80,53,4.0,94,73.3,🔥 Pro,🛠️ Consistent,,Operations
+Karthik_339,98,32,4.9,88,90.4,🏆 Elite,🥇 Customer Hero,,Sales
+Priya_340,81,58,5.0,86,80.3,🔥 Pro,🥇 Customer Hero,,Operations
+Pooja_341,51,51,4.0,87,72.0,🔥 Pro,🛠️ Consistent,,Support
+Bhavna_342,54,36,4.1,92,60.8,⭐ Rising,🛠️ Consistent,,Operations
+Deepak_343,80,45,4.9,91,83.0,🔥 Pro,🥇 Customer Hero,,Sales
+Praveen_344,85,44,4.8,88,83.7,🔥 Pro,🥇 Customer Hero,,Support
+Priya_345,92,45,4.1,90,74.7,🔥 Pro,🛠️ Consistent,,Operations
+Anita_346,54,36,4.5,85,62.5,⭐ Rising,🛠️ Consistent,,Operations
+Tejas_347,82,32,4.1,90,77.8,🔥 Pro,🛠️ Consistent,,Sales
+Swathi_348,77,40,4.8,86,81.9,🔥 Pro,🥇 Customer Hero,,Support
+Vikram_349,76,46,4.0,93,74.1,🔥 Pro,🛠️ Consistent,,Support
+Kiran_350,97,31,4.7,90,88.8,🏆 Elite,🛠️ Consistent,,Sales
+Suresh_351,78,55,4.2,84,78.1,🔥 Pro,🛠️ Consistent,,Sales
+Meena_352,85,35,4.1,89,69.5,⭐ Rising,🛠️ Consistent,,Operations
+Arjun_353,91,53,4.6,97,88.1,🏆 Elite,🛠️ Consistent,,Sales
+Priya_354,59,45,4.5,98,68.0,⭐ Rising,🛠️ Consistent,,Operations
+Bhavna_355,95,52,4.7,95,90.4,🏆 Elite,🛠️ Consistent,,Sales
+Sneha_356,59,42,4.5,90,69.7,⭐ Rising,🛠️ Consistent,,Sales
+Kiran_357,68,44,4.8,89,82.1,🔥 Pro,🥇 Customer Hero,,Support
+Suresh_358,80,51,4.0,99,76.1,🔥 Pro,🛠️ Consistent,,Support
+Anita_359,67,55,4.1,99,73.5,🔥 Pro,🛠️ Consistent,,Sales
+Meena_360,53,48,5.0,87,83.6,🔥 Pro,🥇 Customer Hero,,Support
+Anita_361,50,59,4.9,96,85.2,🏆 Elite,🥇 Customer Hero,,Support
+Meena_362,74,32,5.0,91,70.9,🔥 Pro,🥇 Customer Hero,,Operations
+Manoj_363,67,39,4.6,96,79.3,🔥 Pro,🛠️ Consistent,,Support
+John_364,54,56,4.1,95,75.3,🔥 Pro,🛠️ Consistent,,Support
+Harsha_365,97,50,4.3,91,79.0,🔥 Pro,🛠️ Consistent,,Operations
+Kavya_366,74,36,4.9,88,71.2,🔥 Pro,🥇 Customer Hero,,Operations
+Karthik_367,71,30,4.8,95,80.2,🔥 Pro,🥇 Customer Hero,,Support
+Pooja_368,66,45,4.4,85,68.2,⭐ Rising,🛠️ Consistent,,Operations
+Rahul_369,86,33,3.9,84,70.4,🔥 Pro,🛠️ Consistent,,Support
+Amit_370,77,57,4.1,92,78.0,🔥 Pro,🛠️ Consistent,,Sales
+Swathi_371,99,57,4.6,88,91.6,🏆 Elite,🛠️ Consistent,,Sales
+Bhavna_372,51,44,5.0,92,67.7,⭐ Rising,🥇 Customer Hero,,Operations
+Praveen_373,60,60,3.9,82,67.6,⭐ Rising,🛠️ Consistent,,Sales
+Vikram_374,52,35,4.6,83,75.7,🔥 Pro,🛠️ Consistent,,Support
+Amit_375,73,37,3.8,83,71.3,🔥 Pro,🛠️ Consistent,,Sales
+Anita_376,96,48,4.6,97,84.1,🔥 Pro,🛠️ Consistent,,Support
+Rohit_377,67,39,4.8,87,74.9,🔥 Pro,🥇 Customer Hero,,Sales
+Divya_378,72,36,4.9,99,71.7,🔥 Pro,🥇 Customer Hero,,Operations
+Praveen_379,82,47,3.8,85,71.7,🔥 Pro,🛠️ Consistent,,Support
+Rahul_380,57,38,5.0,93,82.6,🔥 Pro,🥇 Customer Hero,,Support
+Rohit_381,55,45,4.9,98,83.1,🔥 Pro,🥇 Customer Hero,,Support
+Priya_382,82,39,4.4,97,72.4,🔥 Pro,🛠️ Consistent,,Operations
+Bhavna_383,70,47,4.4,96,78.8,🔥 Pro,🛠️ Consistent,,Support
+Meena_384,72,57,4.0,88,75.4,🔥 Pro,🛠️ Consistent,,Support
+Swathi_385,73,57,4.7,100,85.1,🏆 Elite,🛠️ Consistent,,Support
+Lakshmi_386,61,35,4.2,86,67.8,⭐ Rising,🛠️ Consistent,,Sales
+Neha_387,64,53,4.1,95,71.4,🔥 Pro,🛠️ Consistent,,Sales
+Neha_388,64,37,4.9,100,82.6,🔥 Pro,🥇 Customer Hero,,Support
+Suresh_389,95,54,3.9,92,85.5,🏆 Elite,🛠️ Consistent,,Sales
+Rahul_390,60,30,4.6,82,62.8,⭐ Rising,🛠️ Consistent,,Operations
+Bhavna_391,79,47,4.5,82,79.4,🔥 Pro,🛠️ Consistent,,Sales
+Harsha_392,76,32,4.3,87,74.3,🔥 Pro,🛠️ Consistent,,Support
+Priya_393,92,30,5.0,84,87.4,🏆 Elite,🥇 Customer Hero,,Sales
+Meena_394,77,58,4.5,92,80.5,🔥 Pro,🛠️ Consistent,,Sales
+Tejas_395,50,40,4.6,85,63.1,⭐ Rising,🛠️ Consistent,,Operations
+Amit_396,81,32,4.5,82,69.1,⭐ Rising,🛠️ Consistent,,Operations
+Keerthi_397,50,53,4.3,92,76.4,🔥 Pro,🛠️ Consistent,,Support
+Nisha_398,90,52,4.4,95,86.1,🏆 Elite,🛠️ Consistent,,Sales
+Harsha_399,82,37,4.2,94,79.3,🔥 Pro,🛠️ Consistent,,Sales
+Tejas_400,65,40,4.8,86,80.7,🔥 Pro,🥇 Customer Hero,,Support
+Kiran_401,83,41,5.0,96,85.2,🏆 Elite,🥇 Customer Hero,,Sales
+Harsha_402,72,53,4.4,90,72.9,🔥 Pro,🛠️ Consistent,,Operations
+Priya_403,76,51,4.3,91,78.5,🔥 Pro,🛠️ Consistent,,Support
+Praveen_404,65,40,4.5,84,66.9,⭐ Rising,🛠️ Consistent,,Operations
+Kavya_405,66,41,3.9,96,70.1,🔥 Pro,🛠️ Consistent,,Sales
+Sneha_406,62,48,4.8,95,71.3,🔥 Pro,🥇 Customer Hero,,Operations
+Bhavna_407,57,47,4.8,95,82.2,🔥 Pro,🥇 Customer Hero,,Support
+Priya_408,72,40,4.9,95,72.5,🔥 Pro,🥇 Customer Hero,,Operations
+Praveen_409,83,44,4.1,91,79.6,🔥 Pro,🛠️ Consistent,,Sales
+Vikram_410,91,60,4.8,97,88.4,🏆 Elite,🥇 Customer Hero,,Support
+Karthik_411,57,60,4.0,98,68.9,⭐ Rising,🛠️ Consistent,,Operations
+Lakshmi_412,50,46,4.4,87,64.7,⭐ Rising,🛠️ Consistent,,Sales
+Bhavna_413,95,56,4.6,100,82.9,🔥 Pro,🛠️ Consistent,,Operations
+Karthik_414,98,42,4.6,86,82.0,🔥 Pro,🛠️ Consistent,,Support
+Keerthi_415,77,49,4.0,94,74.9,🔥 Pro,🛠️ Consistent,,Support
+John_416,65,36,4.1,99,72.8,🔥 Pro,🛠️ Consistent,,Support
+Anita_417,71,35,4.9,86,81.5,🔥 Pro,🥇 Customer Hero,,Support
+Karthik_418,69,37,4.9,95,77.1,🔥 Pro,🥇 Customer Hero,,Sales
+Kavya_419,70,36,4.3,99,75.7,🔥 Pro,🛠️ Consistent,,Support
+Anil_420,75,58,4.3,90,79.7,🔥 Pro,🛠️ Consistent,,Support
+Kavya_421,53,58,4.6,93,81.4,🔥 Pro,🛠️ Consistent,,Support
+Ravi_422,78,52,4.9,99,78.3,🔥 Pro,🥇 Customer Hero,,Operations
+Kiran_423,90,53,4.6,97,84.5,🔥 Pro,🛠️ Consistent,,Support
+Anita_424,89,39,3.9,85,80.3,🔥 Pro,🛠️ Consistent,,Sales
+Kavya_425,93,58,4.3,100,82.5,🔥 Pro,🛠️ Consistent,,Support
+Anil_426,77,32,4.7,89,69.8,⭐ Rising,🛠️ Consistent,,Operations
+Vikram_427,58,43,3.9,97,66.4,⭐ Rising,🛠️ Consistent,,Sales
+Arjun_428,65,42,4.3,98,72.3,🔥 Pro,🛠️ Consistent,,Sales
+Rohit_429,75,60,4.3,89,80.0,🔥 Pro,🛠️ Consistent,,Support
+Keerthi_430,85,30,4.6,93,79.0,🔥 Pro,🛠️ Consistent,,Support
+Priya_431,63,32,4.7,95,66.2,⭐ Rising,🛠️ Consistent,,Operations
+Priya_432,71,30,4.4,95,66.2,⭐ Rising,🛠️ Consistent,,Operations
+Vikram_433,67,42,4.0,90,72.1,🔥 Pro,🛠️ Consistent,,Support
+John_434,81,49,4.3,95,74.3,🔥 Pro,🛠️ Consistent,,Operations
+Meena_435,96,44,4.8,86,79.4,🔥 Pro,🥇 Customer Hero,,Operations
+Meena_436,91,59,4.1,88,78.4,🔥 Pro,🛠️ Consistent,,Operations
+Deepak_437,73,53,4.3,88,78.3,🔥 Pro,🛠️ Consistent,,Support
+Lakshmi_438,77,50,4.3,89,72.8,🔥 Pro,🛠️ Consistent,,Operations
+Kavya_439,52,47,5.0,94,84.0,🔥 Pro,🥇 Customer Hero,,Support
+Karthik_440,91,60,4.3,100,81.1,🔥 Pro,🛠️ Consistent,,Operations
+Sneha_441,93,31,4.0,94,72.9,🔥 Pro,🛠️ Consistent,,Support
+Bhavna_442,69,32,4.2,98,65.3,⭐ Rising,🛠️ Consistent,,Operations
+Nisha_443,52,45,4.3,99,66.2,⭐ Rising,🛠️ Consistent,,Sales
+Priya_444,55,49,4.7,94,70.0,⭐ Rising,🛠️ Consistent,,Sales
+Sneha_445,84,34,4.6,86,79.0,🔥 Pro,🛠️ Consistent,,Support
+Ajay_446,84,36,4.1,97,70.3,🔥 Pro,🛠️ Consistent,,Operations
+John_447,54,32,4.1,99,60.3,⭐ Rising,🛠️ Consistent,,Operations
+Anita_448,87,38,3.9,92,70.1,🔥 Pro,🛠️ Consistent,,Operations
+Tejas_449,53,33,4.0,86,68.5,⭐ Rising,🛠️ Consistent,,Support
+Tejas_450,73,36,4.6,88,69.1,⭐ Rising,🛠️ Consistent,,Operations
+Pooja_451,57,53,4.8,85,71.1,🔥 Pro,🥇 Customer Hero,,Sales
+Deepak_452,91,45,4.2,87,83.9,🔥 Pro,🛠️ Consistent,,Sales
+Pooja_453,52,40,4.5,92,63.8,⭐ Rising,🛠️ Consistent,,Operations
+Swathi_454,62,56,4.9,85,73.3,🔥 Pro,🥇 Customer Hero,,Operations
+Harsha_455,92,47,4.6,84,82.2,🔥 Pro,🛠️ Consistent,,Support
+Neha_456,100,52,3.9,98,88.4,🏆 Elite,🛠️ Consistent,,Sales
+Kiran_457,88,40,4.0,95,81.5,🔥 Pro,🛠️ Consistent,,Sales
+John_458,84,56,4.7,87,78.9,🔥 Pro,🛠️ Consistent,,Operations
+Praveen_459,61,42,3.8,86,66.1,⭐ Rising,🛠️ Consistent,,Sales
+Ravi_460,96,37,3.8,88,71.5,🔥 Pro,🛠️ Consistent,,Operations
+Praveen_461,50,38,4.3,97,61.9,⭐ Rising,🛠️ Consistent,,Operations
+Ravi_462,73,50,4.9,92,75.5,🔥 Pro,🥇 Customer Hero,,Operations
+Tejas_463,80,42,4.0,84,76.6,🔥 Pro,🛠️ Consistent,,Sales
+Anita_464,76,42,4.5,89,78.9,🔥 Pro,🛠️ Consistent,,Support
+Vikram_465,98,47,4.4,98,79.7,🔥 Pro,🛠️ Consistent,,Operations
+Nisha_466,51,36,4.2,91,71.8,🔥 Pro,🛠️ Consistent,,Support
+Praveen_467,77,52,4.3,85,78.2,🔥 Pro,🛠️ Consistent,,Support
+Deepak_468,91,54,4.8,89,86.4,🏆 Elite,🥇 Customer Hero,,Support
+Manoj_469,63,37,4.5,97,77.4,🔥 Pro,🛠️ Consistent,,Support
+Ravi_470,78,40,4.7,100,81.2,🔥 Pro,🛠️ Consistent,,Sales
+Priya_471,63,42,4.3,99,76.2,🔥 Pro,🛠️ Consistent,,Support
+Praveen_472,89,57,3.9,94,76.5,🔥 Pro,🛠️ Consistent,,Support
+Karthik_473,66,47,4.5,91,79.1,🔥 Pro,🛠️ Consistent,,Support
+Amit_474,99,47,4.3,94,79.0,🔥 Pro,🛠️ Consistent,,Operations
+Ravi_475,73,56,4.4,95,80.8,🔥 Pro,🛠️ Consistent,,Support
+Arjun_476,93,56,4.2,90,79.9,🔥 Pro,🛠️ Consistent,,Support
+Rahul_477,68,43,4.5,96,74.9,🔥 Pro,🛠️ Consistent,,Sales
+Sneha_478,78,58,4.0,90,77.8,🔥 Pro,🛠️ Consistent,,Sales
+Swathi_479,50,30,4.9,93,62.7,⭐ Rising,🥇 Customer Hero,,Operations
+Karthik_480,80,58,4.7,97,79.3,🔥 Pro,🛠️ Consistent,,Operations
+Amit_481,89,34,4.7,96,74.7,🔥 Pro,🛠️ Consistent,,Operations
+Rahul_482,66,43,4.5,90,68.7,⭐ Rising,🛠️ Consistent,,Operations
+Deepak_483,99,51,4.6,100,82.6,🔥 Pro,🛠️ Consistent,,Operations
+Tejas_484,51,50,3.8,89,62.0,⭐ Rising,🛠️ Consistent,,Operations
+Swathi_485,66,57,3.9,90,73.8,🔥 Pro,🛠️ Consistent,,Support
+Keerthi_486,87,36,4.3,96,72.3,🔥 Pro,🛠️ Consistent,,Operations
+Praveen_487,92,45,4.9,82,85.2,🏆 Elite,🥇 Customer Hero,,Support
+Anita_488,91,48,4.0,85,74.2,🔥 Pro,🛠️ Consistent,,Operations
+Priya_489,92,55,4.1,83,84.4,🔥 Pro,🛠️ Consistent,,Sales
+Pooja_490,85,59,3.8,91,75.1,🔥 Pro,🛠️ Consistent,,Operations
+John_491,67,34,4.0,94,63.7,⭐ Rising,🛠️ Consistent,,Operations
+Kiran_492,75,33,4.2,96,67.2,⭐ Rising,🛠️ Consistent,,Operations
+Tejas_493,89,56,4.0,98,77.3,🔥 Pro,🛠️ Consistent,,Operations
+Pooja_494,91,45,4.0,97,75.8,🔥 Pro,🛠️ Consistent,,Support
+Keerthi_495,76,39,4.0,99,75.8,🔥 Pro,🛠️ Consistent,,Sales
+Ajay_496,94,45,4.0,93,84.8,🔥 Pro,🛠️ Consistent,,Sales
+Anita_497,58,39,4.9,90,71.3,🔥 Pro,🥇 Customer Hero,,Sales
+Praveen_498,55,31,3.9,96,63.6,⭐ Rising,🛠️ Consistent,,Sales
+Anil_499,71,31,4.5,86,74.2,🔥 Pro,🛠️ Consistent,,Sales
+Bhavna_500,53,48,4.2,85,73.8,🔥 Pro,🛠️ Consistent,,Support
+Praveen_501,52,55,4.9,95,70.4,🔥 Pro,🥇 Customer Hero,,Sales
+Pooja_502,85,55,5.0,90,87.0,🏆 Elite,🥇 Customer Hero,,Sales
+Tejas_503,53,58,3.9,98,73.5,🔥 Pro,🛠️ Consistent,,Support
+Harsha_504,82,30,4.4,91,76.1,🔥 Pro,🛠️ Consistent,,Support
+Meena_505,57,56,4.1,93,68.0,⭐ Rising,🛠️ Consistent,,Sales
+Meena_506,63,36,4.1,85,68.2,⭐ Rising,🛠️ Consistent,,Sales
+Ravi_507,75,45,4.5,83,77.3,🔥 Pro,🛠️ Consistent,,Sales
+Harsha_508,50,39,4.7,96,66.7,⭐ Rising,🛠️ Consistent,,Sales
+Tejas_509,94,35,4.8,91,88.4,🏆 Elite,🥇 Customer Hero,,Sales
+Rahul_510,75,53,4.8,90,84.7,🔥 Pro,🥇 Customer Hero,,Support
+Kavya_511,54,42,4.5,90,76.8,🔥 Pro,🛠️ Consistent,,Support
+Ajay_512,91,39,4.0,89,73.8,🔥 Pro,🛠️ Consistent,,Support
+Lakshmi_513,87,59,4.9,93,88.6,🏆 Elite,🥇 Customer Hero,,Support
+Ajay_514,63,33,4.4,93,75.0,🔥 Pro,🛠️ Consistent,,Support
+John_515,56,52,4.2,89,66.5,⭐ Rising,🛠️ Consistent,,Operations
+Praveen_516,51,51,4.0,95,64.1,⭐ Rising,🛠️ Consistent,,Operations
+Pooja_517,61,33,4.0,97,61.9,⭐ Rising,🛠️ Consistent,,Operations
+Ajay_518,90,57,4.9,86,87.8,🏆 Elite,🥇 Customer Hero,,Support
+Divya_519,58,51,4.9,98,71.9,🔥 Pro,🥇 Customer Hero,,Operations
+Meena_520,65,59,4.8,95,75.5,🔥 Pro,🥇 Customer Hero,,Operations
+Anil_521,88,54,4.9,92,88.0,🏆 Elite,🥇 Customer Hero,,Sales
+Swathi_522,69,32,4.6,91,77.6,🔥 Pro,🛠️ Consistent,,Support
+Bhavna_523,58,43,4.8,91,81.1,🔥 Pro,🥇 Customer Hero,,Support
+Swathi_524,51,57,4.3,86,66.8,⭐ Rising,🛠️ Consistent,,Operations
+Rahul_525,77,32,4.4,93,68.4,⭐ Rising,🛠️ Consistent,,Operations
+Kiran_526,89,57,4.3,88,80.7,🔥 Pro,🛠️ Consistent,,Support
+Swathi_527,66,50,4.6,83,80.1,🔥 Pro,🛠️ Consistent,,Support
+Deepak_528,91,52,4.0,98,76.7,🔥 Pro,🛠️ Consistent,,Operations
+Manoj_529,55,41,4.4,90,64.2,⭐ Rising,🛠️ Consistent,,Operations
+Swathi_530,89,55,4.1,97,78.8,🔥 Pro,🛠️ Consistent,,Support
+Anita_531,55,54,4.3,93,68.0,⭐ Rising,🛠️ Consistent,,Sales
+Deepak_532,90,33,4.1,83,81.2,🔥 Pro,🛠️ Consistent,,Sales
+Rahul_533,81,59,3.9,83,78.1,🔥 Pro,🛠️ Consistent,,Sales
+Amit_534,57,49,4.0,96,67.0,⭐ Rising,🛠️ Consistent,,Sales
+Bhavna_535,81,37,4.7,98,82.2,🔥 Pro,🛠️ Consistent,,Sales
+Sneha_536,98,34,4.3,93,77.5,🔥 Pro,🛠️ Consistent,,Support
+Praveen_537,84,30,4.8,90,82.8,🔥 Pro,🥇 Customer Hero,,Sales
+Rahul_538,69,45,4.5,100,71.2,🔥 Pro,🛠️ Consistent,,Operations
+Kavya_539,82,50,4.8,93,85.1,🏆 Elite,🥇 Customer Hero,,Support
+Sneha_540,56,33,4.6,91,76.5,🔥 Pro,🛠️ Consistent,,Support
+Harsha_541,100,32,4.2,90,75.8,🔥 Pro,🛠️ Consistent,,Support
+Rahul_542,61,60,4.7,95,84.0,🔥 Pro,🛠️ Consistent,,Support
+Neha_543,72,48,4.7,98,74.0,🔥 Pro,🛠️ Consistent,,Operations
+Priya_544,50,35,4.4,86,60.5,⭐ Rising,🛠️ Consistent,,Operations
+John_545,87,37,3.8,100,71.7,🔥 Pro,🛠️ Consistent,,Support
+Neha_546,61,47,4.4,91,77.4,🔥 Pro,🛠️ Consistent,,Support
+Kiran_547,97,45,4.4,94,78.4,🔥 Pro,🛠️ Consistent,,Operations
+Lakshmi_548,70,56,4.4,95,80.5,🔥 Pro,🛠️ Consistent,,Support
+Harsha_549,99,35,4.0,84,85.4,🏆 Elite,🛠️ Consistent,,Sales
+Sneha_550,89,38,4.0,84,70.5,🔥 Pro,🛠️ Consistent,,Operations
+Neha_551,59,47,4.9,91,72.7,🔥 Pro,🥇 Customer Hero,,Sales
+Meena_552,72,38,4.5,93,78.1,🔥 Pro,🛠️ Consistent,,Support
+Priya_553,77,46,4.5,93,80.2,🔥 Pro,🛠️ Consistent,,Support
+Swathi_554,54,44,4.3,94,66.6,⭐ Rising,🛠️ Consistent,,Sales
+Ajay_555,51,41,4.3,98,65.2,⭐ Rising,🛠️ Consistent,,Sales
+Ravi_556,95,47,4.7,96,80.4,🔥 Pro,🛠️ Consistent,,Operations
+Keerthi_557,79,46,4.6,93,81.6,🔥 Pro,🛠️ Consistent,,Support
+Swathi_558,67,42,4.9,93,83.2,🔥 Pro,🥇 Customer Hero,,Support
+Keerthi_559,95,41,4.8,99,90.3,🏆 Elite,🥇 Customer Hero,,Sales
+Rahul_560,79,47,4.4,97,79.8,🔥 Pro,🛠️ Consistent,,Support
+Arjun_561,72,35,4.5,95,68.6,⭐ Rising,🛠️ Consistent,,Operations
+Deepak_562,91,48,4.4,98,77.9,🔥 Pro,🛠️ Consistent,,Operations
+Arjun_563,78,38,4.2,99,77.9,🔥 Pro,🛠️ Consistent,,Sales
+Praveen_564,83,40,4.9,97,76.0,🔥 Pro,🥇 Customer Hero,,Operations
+Divya_565,56,41,4.8,95,70.4,🔥 Pro,🥇 Customer Hero,,Sales
+Keerthi_566,61,43,4.3,95,70.1,🔥 Pro,🛠️ Consistent,,Sales
+Lakshmi_567,92,38,4.8,100,88.6,🏆 Elite,🥇 Customer Hero,,Sales
+Priya_568,52,58,4.3,83,76.7,🔥 Pro,🛠️ Consistent,,Support
+Arjun_569,62,43,4.2,91,69.6,⭐ Rising,🛠️ Consistent,,Sales
+Amit_570,63,52,4.6,85,72.8,🔥 Pro,🛠️ Consistent,,Sales
+Divya_571,71,52,4.0,92,70.1,🔥 Pro,🛠️ Consistent,,Operations
+Tejas_572,60,60,3.8,92,68.0,⭐ Rising,🛠️ Consistent,,Operations
+Kiran_573,95,58,4.1,99,87.8,🏆 Elite,🛠️ Consistent,,Sales
+Lakshmi_574,100,55,4.1,82,88.3,🏆 Elite,🛠️ Consistent,,Sales
+Sneha_575,95,57,4.1,91,79.2,🔥 Pro,🛠️ Consistent,,Support
+Harsha_576,85,31,4.3,100,81.4,🔥 Pro,🛠️ Consistent,,Sales
+Manoj_577,76,54,4.2,92,73.4,🔥 Pro,🛠️ Consistent,,Operations
+Anita_578,67,51,4.5,84,70.8,🔥 Pro,🛠️ Consistent,,Operations
+Harsha_579,70,44,3.9,93,71.9,🔥 Pro,🛠️ Consistent,,Support
+Kiran_580,74,58,3.8,90,73.6,🔥 Pro,🛠️ Consistent,,Support
+Meena_581,85,37,4.0,95,70.1,🔥 Pro,🛠️ Consistent,,Operations
+Rohit_582,59,31,4.3,99,68.3,⭐ Rising,🛠️ Consistent,,Sales
+Praveen_583,86,51,4.0,86,75.4,🔥 Pro,🛠️ Consistent,,Support
+Suresh_584,92,46,4.9,94,86.6,🏆 Elite,🥇 Customer Hero,,Support
+Neha_585,81,30,4.4,93,76.2,🔥 Pro,🛠️ Consistent,,Support
+Vikram_586,78,39,4.5,84,70.5,🔥 Pro,🛠️ Consistent,,Operations
+Arjun_587,83,30,4.4,82,79.1,🔥 Pro,🛠️ Consistent,,Sales
+Ajay_588,57,37,4.1,93,71.6,🔥 Pro,🛠️ Consistent,,Support
+Swathi_589,95,44,4.4,93,87.6,🏆 Elite,🛠️ Consistent,,Sales
+Keerthi_590,79,35,5.0,89,83.8,🔥 Pro,🥇 Customer Hero,,Support
+Vikram_591,96,30,3.9,96,84.0,🔥 Pro,🛠️ Consistent,,Sales
+Amit_592,77,35,4.4,88,77.2,🔥 Pro,🛠️ Consistent,,Sales
+Rahul_593,84,59,4.4,91,78.4,🔥 Pro,🛠️ Consistent,,Operations
+Manoj_594,79,45,4.0,91,74.0,🔥 Pro,🛠️ Consistent,,Support
+Anita_595,59,54,4.9,84,71.7,🔥 Pro,🥇 Customer Hero,,Operations
+John_596,100,42,4.3,94,89.4,🏆 Elite,🛠️ Consistent,,Sales
+Amit_597,94,41,4.2,84,84.7,🔥 Pro,🛠️ Consistent,,Sales
+Manoj_598,95,43,4.6,91,88.5,🏆 Elite,🛠️ Consistent,,Sales
+Rahul_599,88,44,4.5,88,84.2,🔥 Pro,🛠️ Consistent,,Sales
+Rohit_600,87,57,4.1,85,77.8,🔥 Pro,🛠️ Consistent,,Support
+Tejas_601,99,33,4.7,85,89.5,🏆 Elite,🛠️ Consistent,,Sales
+Amit_602,85,52,4.9,90,86.1,🏆 Elite,🥇 Customer Hero,,Sales
+Divya_603,89,48,4.7,93,78.6,🔥 Pro,🛠️ Consistent,,Operations
+Arjun_604,62,38,4.0,82,70.0,⭐ Rising,🛠️ Consistent,,Support
+Ravi_605,64,32,4.5,99,76.7,🔥 Pro,🛠️ Consistent,,Support
+Ajay_606,82,31,3.9,92,66.5,⭐ Rising,🛠️ Consistent,,Operations
+Arjun_607,53,46,4.0,90,71.5,🔥 Pro,🛠️ Consistent,,Support
+Kiran_608,52,45,4.4,98,66.7,⭐ Rising,🛠️ Consistent,,Sales
+Ravi_609,54,32,4.4,100,74.6,🔥 Pro,🛠️ Consistent,,Support
+Ravi_610,81,56,4.9,87,79.2,🔥 Pro,🥇 Customer Hero,,Operations
+Pooja_611,79,35,3.9,88,75.2,🔥 Pro,🛠️ Consistent,,Sales
+Divya_612,72,41,4.4,89,69.2,⭐ Rising,🛠️ Consistent,,Operations
+Keerthi_613,81,48,4.7,99,76.8,🔥 Pro,🛠️ Consistent,,Operations
+Arjun_614,99,37,3.8,86,72.2,🔥 Pro,🛠️ Consistent,,Operations
+Rohit_615,65,55,3.8,92,72.3,🔥 Pro,🛠️ Consistent,,Support
+Tejas_616,78,54,4.3,99,80.1,🔥 Pro,🛠️ Consistent,,Sales
+Anita_617,50,30,4.6,88,60.4,⭐ Rising,🛠️ Consistent,,Operations
+Ravi_618,92,47,4.3,95,86.0,🏆 Elite,🛠️ Consistent,,Sales
+Ajay_619,62,57,4.6,92,72.5,🔥 Pro,🛠️ Consistent,,Operations
+Neha_620,60,46,4.4,100,71.0,🔥 Pro,🛠️ Consistent,,Sales
+Amit_621,57,58,4.5,97,81.0,🔥 Pro,🛠️ Consistent,,Support
+Neha_622,76,33,4.6,94,78.3,🔥 Pro,🛠️ Consistent,,Sales
+Kavya_623,53,40,4.4,84,62.7,⭐ Rising,🛠️ Consistent,,Operations
+Anil_624,66,44,4.8,83,74.5,🔥 Pro,🥇 Customer Hero,,Sales
+Sneha_625,53,54,4.8,90,69.9,⭐ Rising,🥇 Customer Hero,,Operations
+Deepak_626,91,33,4.3,87,71.7,🔥 Pro,🛠️ Consistent,,Operations
+Karthik_627,73,31,4.8,89,77.3,🔥 Pro,🥇 Customer Hero,,Sales
+Praveen_628,54,43,4.5,83,76.3,🔥 Pro,🛠️ Consistent,,Support
+Anita_629,77,36,4.6,91,79.2,🔥 Pro,🛠️ Consistent,,Support
+Anil_630,79,50,5.0,87,83.2,🔥 Pro,🥇 Customer Hero,,Sales
+Karthik_631,73,39,4.9,99,79.7,🔥 Pro,🥇 Customer Hero,,Sales
+Swathi_632,90,46,4.1,93,76.7,🔥 Pro,🛠️ Consistent,,Support
+Anil_633,60,58,4.2,89,69.5,⭐ Rising,🛠️ Consistent,,Operations
+Kiran_634,82,52,4.3,82,80.2,🔥 Pro,🛠️ Consistent,,Sales
+Harsha_635,65,31,4.3,85,63.1,⭐ Rising,🛠️ Consistent,,Operations
+Swathi_636,84,53,4.1,90,77.2,🔥 Pro,🛠️ Consistent,,Support
+Kiran_637,59,36,4.3,90,63.3,⭐ Rising,🛠️ Consistent,,Operations
+Ravi_638,84,60,4.9,82,87.4,🏆 Elite,🥇 Customer Hero,,Support
+Karthik_639,54,33,4.8,94,64.3,⭐ Rising,🥇 Customer Hero,,Operations
+Deepak_640,50,54,4.8,90,68.2,⭐ Rising,🥇 Customer Hero,,Sales
+Neha_641,52,44,4.3,89,63.5,⭐ Rising,🛠️ Consistent,,Operations
+Nisha_642,52,60,4.9,88,71.8,🔥 Pro,🥇 Customer Hero,,Operations
+Neha_643,97,41,4.7,96,83.9,🔥 Pro,🛠️ Consistent,,Support
+John_644,61,60,4.7,96,74.1,🔥 Pro,🛠️ Consistent,,Operations
+Swathi_645,60,35,4.3,86,73.2,🔥 Pro,🛠️ Consistent,,Support
+Harsha_646,75,35,3.8,82,64.0,⭐ Rising,🛠️ Consistent,,Operations
+Manoj_647,70,52,4.9,85,74.5,🔥 Pro,🥇 Customer Hero,,Operations
+Sneha_648,78,55,4.3,90,79.4,🔥 Pro,🛠️ Consistent,,Support
+Karthik_649,62,58,5.0,88,86.6,🏆 Elite,🥇 Customer Hero,,Support
+Deepak_650,82,60,4.1,86,75.8,🔥 Pro,🛠️ Consistent,,Operations
+Rahul_651,93,36,4.4,100,79.3,🔥 Pro,🛠️ Consistent,,Support
+Kavya_652,55,57,4.6,91,81.2,🔥 Pro,🛠️ Consistent,,Support
+Neha_653,89,51,4.1,83,82.5,🔥 Pro,🛠️ Consistent,,Sales
+Manoj_654,67,37,3.8,91,63.1,⭐ Rising,🛠️ Consistent,,Operations
+Praveen_655,92,36,5.0,89,85.3,🏆 Elite,🥇 Customer Hero,,Support
+Kavya_656,89,57,4.5,89,86.1,🏆 Elite,🛠️ Consistent,,Sales
+Praveen_657,61,32,3.8,100,66.5,⭐ Rising,🛠️ Consistent,,Sales
+Swathi_658,64,46,4.4,92,68.6,⭐ Rising,🛠️ Consistent,,Operations
+Vikram_659,68,31,4.6,84,65.7,⭐ Rising,🛠️ Consistent,,Operations
+Neha_660,71,48,4.9,86,73.7,🔥 Pro,🥇 Customer Hero,,Operations
+Anita_661,60,59,5.0,93,75.0,🔥 Pro,🥇 Customer Hero,,Operations
+Rohit_662,60,34,4.3,91,63.1,⭐ Rising,🛠️ Consistent,,Operations
+John_663,72,51,5.0,83,75.2,🔥 Pro,🥇 Customer Hero,,Operations
+Praveen_664,51,56,4.4,85,77.6,🔥 Pro,🛠️ Consistent,,Support
+Ravi_665,57,49,4.7,88,80.7,🔥 Pro,🛠️ Consistent,,Support
+Suresh_666,79,45,4.3,93,77.8,🔥 Pro,🛠️ Consistent,,Support
+Meena_667,55,40,4.5,98,68.3,⭐ Rising,🛠️ Consistent,,Sales
+Nisha_668,66,45,3.8,99,71.1,🔥 Pro,🛠️ Consistent,,Support
+Swathi_669,57,51,5.0,84,84.3,🔥 Pro,🥇 Customer Hero,,Support
+Priya_670,53,53,4.4,91,77.8,🔥 Pro,🛠️ Consistent,,Support
+Karthik_671,64,51,3.9,94,67.3,⭐ Rising,🛠️ Consistent,,Operations
+Anita_672,100,44,5.0,87,93.1,🏆 Elite,🥇 Customer Hero,,Sales
+Bhavna_673,71,57,4.8,86,84.7,🔥 Pro,🥇 Customer Hero,,Support
+Suresh_674,90,55,4.8,93,81.6,🔥 Pro,🥇 Customer Hero,,Operations
+Meena_675,56,38,4.7,88,65.2,⭐ Rising,🛠️ Consistent,,Operations
+Suresh_676,96,39,4.1,92,74.3,🔥 Pro,🛠️ Consistent,,Operations
+Rohit_677,70,36,4.3,97,67.3,⭐ Rising,🛠️ Consistent,,Operations
+Suresh_678,90,56,4.1,93,84.5,🔥 Pro,🛠️ Consistent,,Sales
+Lakshmi_679,99,36,4.2,97,75.4,🔥 Pro,🛠️ Consistent,,Operations
+Karthik_680,89,41,4.5,82,79.3,🔥 Pro,🛠️ Consistent,,Support
+Kiran_681,86,46,4.7,92,77.0,🔥 Pro,🛠️ Consistent,,Operations
+Nisha_682,59,43,3.9,100,67.2,⭐ Rising,🛠️ Consistent,,Sales
+Swathi_683,82,49,4.1,82,72.1,🔥 Pro,🛠️ Consistent,,Operations
+Praveen_684,80,54,4.6,97,83.7,🔥 Pro,🛠️ Consistent,,Support
+Praveen_685,77,52,4.5,85,80.6,🔥 Pro,🛠️ Consistent,,Support
+Keerthi_686,100,42,4.5,99,91.1,🏆 Elite,🛠️ Consistent,,Sales
+Swathi_687,55,51,4.8,86,69.2,⭐ Rising,🥇 Customer Hero,,Operations
+Neha_688,73,46,4.0,89,68.6,⭐ Rising,🛠️ Consistent,,Operations
+Neha_689,57,48,3.8,88,63.1,⭐ Rising,🛠️ Consistent,,Operations
+Priya_690,54,52,4.6,89,79.9,🔥 Pro,🛠️ Consistent,,Support
+Swathi_691,83,50,4.7,84,76.5,🔥 Pro,🛠️ Consistent,,Operations
+John_692,71,50,3.8,94,72.7,🔥 Pro,🛠️ Consistent,,Sales
+Manoj_693,89,56,3.9,83,81.8,🔥 Pro,🛠️ Consistent,,Sales
+Priya_694,70,50,3.8,86,71.2,🔥 Pro,🛠️ Consistent,,Support
+Priya_695,93,41,4.1,82,74.9,🔥 Pro,🛠️ Consistent,,Support
+Suresh_696,98,48,4.4,86,78.8,🔥 Pro,🛠️ Consistent,,Operations
+Kiran_697,71,33,4.0,89,71.7,🔥 Pro,🛠️ Consistent,,Sales
+Arjun_698,79,57,4.6,90,77.4,🔥 Pro,🛠️ Consistent,,Operations
+Meena_699,51,57,4.9,94,70.0,⭐ Rising,🥇 Customer Hero,,Sales
+Deepak_700,67,41,4.3,94,72.8,🔥 Pro,🛠️ Consistent,,Sales
+Ajay_701,83,60,4.4,86,82.5,🔥 Pro,🛠️ Consistent,,Sales
+Deepak_702,72,50,4.3,93,71.7,🔥 Pro,🛠️ Consistent,,Operations
+Nisha_703,79,46,4.0,98,74.9,🔥 Pro,🛠️ Consistent,,Support
+Suresh_704,100,38,4.6,98,91.2,🏆 Elite,🛠️ Consistent,,Sales
+Kavya_705,81,45,4.2,93,76.8,🔥 Pro,🛠️ Consistent,,Support
+Kavya_706,56,41,4.0,90,65.1,⭐ Rising,🛠️ Consistent,,Sales
+Suresh_707,79,45,4.6,88,73.6,🔥 Pro,🛠️ Consistent,,Operations
+Swathi_708,91,42,4.3,83,77.4,🔥 Pro,🛠️ Consistent,,Support
+Anita_709,82,52,4.6,99,83.7,🔥 Pro,🛠️ Consistent,,Sales
+Priya_710,58,30,3.8,82,57.4,⭐ Rising,🛠️ Consistent,,Operations
+Praveen_711,52,38,4.7,90,64.2,⭐ Rising,🛠️ Consistent,,Operations
+Anil_712,55,42,4.4,86,64.1,⭐ Rising,🛠️ Consistent,,Operations
+Divya_713,63,47,4.9,94,83.9,🔥 Pro,🥇 Customer Hero,,Support
+Nisha_714,78,36,4.0,83,66.5,⭐ Rising,🛠️ Consistent,,Operations
+Rohit_715,100,39,3.9,99,87.2,🏆 Elite,🛠️ Consistent,,Sales
+Ajay_716,83,52,4.0,89,75.6,🔥 Pro,🛠️ Consistent,,Support
+John_717,87,42,4.9,93,85.2,🏆 Elite,🥇 Customer Hero,,Support
+Arjun_718,88,40,4.2,99,73.5,🔥 Pro,🛠️ Consistent,,Operations
+Neha_719,85,51,4.3,90,79.3,🔥 Pro,🛠️ Consistent,,Support
+Arjun_720,59,57,4.7,87,72.1,🔥 Pro,🛠️ Consistent,,Sales
+Swathi_721,93,58,4.3,91,81.6,🔥 Pro,🛠️ Consistent,,Support
+Amit_722,98,31,4.9,95,91.0,🏆 Elite,🥇 Customer Hero,,Sales
